@@ -82,7 +82,7 @@
 /roomleave - ????
 /lapwin - Crashes the client!
 /getending - ???
-/testlog - Opens a gran console logfile?
+/testlog - Opens a gran console logfile? Send a packet named log
 /repeatsticker - Opens a msgbox with sticker repeat count
 /script - ???
 /pvp - ???

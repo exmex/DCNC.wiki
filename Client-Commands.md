@@ -1,145 +1,128 @@
-/bm - Always have boost available + no map collisions
 ```
-Address  Disassembly                                     String                        
-005013D8 push driftcity_dump.9516F0                      "/xtrap"
-0050144B push driftcity_dump.9516F0                      "/xtrap"
-0051BB3D push driftcity_dump.9552B4                      "/dev"
-0051BB53 push driftcity_dump.9552AC                      "/alpha"
-0051BB69 push driftcity_dump.9516F0                      "/xtrap"
-0051BB7C push driftcity_dump.9552A4                      "/hsbgen"
-0051BB8F push driftcity_dump.95529C                      "/runsw"
-0051BD0D push driftcity_dump.9552B4                      "/dev"
-0051BD23 push driftcity_dump.9552AC                      "/alpha"
-0051BD39 push driftcity_dump.9516F0                      "/xtrap"
-0051BD5B push driftcity_dump.95529C                      "/runsw"
-0051BEB3 push driftcity_dump.9552AC                      "/alpha"
-0051BEC9 push driftcity_dump.9552A4                      "/hsbgen"
-0051BEEB push driftcity_dump.95529C                      "/runsw"
-0051C02E push driftcity_dump.9552DC                      "/UserID"
-0051C078 push driftcity_dump.9552D4                      "/ticket"
-0051C10D push driftcity_dump.9552AC                      "/alpha"
-0051C123 push driftcity_dump.9552E4                      "/DC_HongKong"
-0051C139 push driftcity_dump.9516F0                      "/xtrap"
-0051C14C push driftcity_dump.9552A4                      "/hsbgen"
-0051C15F push driftcity_dump.95529C                      "/runsw"
-0051C2C3 push driftcity_dump.9552AC                      "/alpha"
-0051C2D9 push driftcity_dump.9516F0                      "/xtrap"
-0051C2EC push driftcity_dump.9552A4                      "/hsbgen"
-0051C2FF push driftcity_dump.95529C                      "/runsw"
-005D7F27 mov ebx,15F926                                  L"/d"
-005E1AF6 push driftcity_dump.44355C                      "/5"
-006112A2 push driftcity_dump.95FCE8                      L"/fps"
-006142BE push driftcity_dump.95FDEC                      L"/pvptraffic"
-006142FB push driftcity_dump.95FDD0                      L"/pvpfullstart"
-00614329 push driftcity_dump.95FDBC                      L"/pvpload"
-006145EC mov dword ptr ss:[esp+38],driftcity_dump.961014 L"/renamechar"
-006145F4 mov dword ptr ss:[esp+3C],driftcity_dump.961004 L"/level"
-006145FC mov dword ptr ss:[esp+40],driftcity_dump.960FEC L"/questclear"
-00614604 mov dword ptr ss:[esp+44],driftcity_dump.960FE0 L"/jump"
-0061460C mov dword ptr ss:[esp+48],driftcity_dump.960FD4 L"/gps"
-00614614 mov dword ptr ss:[esp+4C],driftcity_dump.960FC4 L"/angle"
-0061461C mov dword ptr ss:[esp+50],driftcity_dump.960FB8 L"/move"
-00614624 mov dword ptr ss:[esp+54],driftcity_dump.960FAC L"/kick"
-0061462C mov dword ptr ss:[esp+58],driftcity_dump.960F90 L"/contestroom"
-00614634 mov dword ptr ss:[esp+5C],driftcity_dump.960F88 L"/uc"
-0061463C mov dword ptr ss:[esp+60],driftcity_dump.960F7C L"/stat"
-00614644 mov dword ptr ss:[esp+64],driftcity_dump.960F60 L"/alchemylevel"
-0061464C mov dword ptr ss:[esp+68],driftcity_dump.960F44 L"/wmtimecheat"
-00614654 mov dword ptr ss:[esp+6C],driftcity_dump.960F30 L"/renttime"
-0061471A push driftcity_dump.960EEC                      L"/defaultteammark"
-006147E5 push driftcity_dump.960EC8                      L"/dumptexturelist"
-00614805 push driftcity_dump.960EAC                      L"/savecubemap"
-00614825 push driftcity_dump.960E9C                      L"/cruise"
-0061487F push driftcity_dump.960E7C                      L"/tmarktest"
-006148AB push driftcity_dump.960E64                      L"/couponitem"
-0061490D push driftcity_dump.960E4C                      L"/stickerup"
-006149E0 push driftcity_dump.960E24                      L"/stickerlist"
-00614A25 push driftcity_dump.960E04                      L"/stickersearch"
-00614AB0 push driftcity_dump.960DD8                      L"/callmission"
-00614AC5 push driftcity_dump.960DC0                      L"/underauto"
-00614B18 push driftcity_dump.960DA8                      L"/underchase"
-00614B5B push driftcity_dump.960D94                      L"/unloadcm"
-00614B9B push driftcity_dump.960D80                      L"/addcombo"
-00614CD0 push driftcity_dump.960D54                      L"/couponvar"
-00614DC5 push driftcity_dump.960C88                      L"/coupon"
-00614E2F push driftcity_dump.960C5C                      L"/membercheckoff"
-00614E5D push driftcity_dump.960C44                      L"/recordall"
-00614E8B push driftcity_dump.960C30                      L"/recordme"
-00614EB9 push driftcity_dump.960C18                      L"/stoprecord"
-00614EE1 push driftcity_dump.960C04                      L"/omdbase0"
-00614F39 push driftcity_dump.960BF0                      L"/omdbase1"
-00614F75 push driftcity_dump.960BE0                      L"/gr"
-00614F9F push driftcity_dump.960BCC                      L"/as"
-00614FC9 push driftcity_dump.960BB8                      L"/ps"
-00615008 push driftcity_dump.960BA0                      L"/ac"
-00615032 push driftcity_dump.960B8C                      L"/bz"
-0061505C push driftcity_dump.960B78                      L"/tc"
-00615071 push driftcity_dump.960B6C                      L"/pgm"
-0061508C push driftcity_dump.960B60                      L"/fuel"
-006151D8 push driftcity_dump.960B50                      L"/mitron"
-006152D9 push driftcity_dump.960B34                      L"/recordindex"
-00615362 push driftcity_dump.960AE4                      L"/resumerecord"
-006153D8 push driftcity_dump.960AA0                      L"/dumpland"
-006153F3 push driftcity_dump.960A94                      L"/fov"
-006155D8 push driftcity_dump.960A7C                      L"/saveindex"
-00615624 push driftcity_dump.960A50                      L"/moon"
-00615652 push driftcity_dump.960A40                      L"/ko"
-0061567C push driftcity_dump.960A2C                      L"/cras"
-006156A6 push driftcity_dump.960A18                      L"/oros"
-006156D0 push driftcity_dump.960A04                      L"/tai"
-006156E5 push driftcity_dump.9609F0                      L"/pathcam"
-00615809 push driftcity_dump.9609DC                      L"/aniscene"
-0061594A push driftcity_dump.9609A4                      L"/superturbo"
-00615974 push driftcity_dump.960988                      L"/turbo"
-00615989 push driftcity_dump.960964                      L"/enablerealmatch"
-0061599E push driftcity_dump.960944                      L"/realmatchtime"
-006159B3 push driftcity_dump.960F7C                      L"/stat"
-00615BA8 push driftcity_dump.960914                      L"/checkstat"
-00615BCA push driftcity_dump.960904                      L"/batman"
-00615BDE push driftcity_dump.9608FC                      L"/bm"
-00615BF3 push driftcity_dump.9608E8                      L"/carscale"
-00615C39 push driftcity_dump.9608DC                      L"/ping"
-00615C6B push driftcity_dump.9608C4                      L"/roomleave"
-00615C96 push driftcity_dump.9608B4                      L"/lapwin"
-00615CC1 push driftcity_dump.96089C                      L"/getending"
-00615CE3 push driftcity_dump.960888                      L"/testlog "
-00615D44 push driftcity_dump.960860                      L"/repeatsticker"
-00615DD1 push driftcity_dump.960834                      L"/script"
-00615E08 push driftcity_dump.960828                      L"/pvp"
-00615E2E push driftcity_dump.960810                      L"/pvpcreate"
-00615EB6 push driftcity_dump.9607E8                      L"/pvpteam"
-00615F3E push driftcity_dump.9607D4                      L"/pvpjoin"
-00615FEC push driftcity_dump.960788                      L"/clearnote"
-0061601D push driftcity_dump.96077C                      L"/vcb"
-006160CE push driftcity_dump.960758                      L"/auctioniconcolor"
-0061617B push driftcity_dump.96071C                      L"/effectrevive"
-006161CE push driftcity_dump.960704                      L"/openinven"
-0061621F push driftcity_dump.9606E0                      L"/autopartypatrol"
-00616272 push driftcity_dump.9606CC                      L"/pvptrack"
-006162FD push driftcity_dump.9606B0                      L"/spenable"
-00616350 push driftcity_dump.960680                      L"/pinfotest"
-0061640D push driftcity_dump.960650                      L"/finishapprentice"
-00616435 push driftcity_dump.960640                      L"/ditem"
-00616473 push driftcity_dump.960634                      L"/rank"
-00616658 push driftcity_dump.9605CC                      L"/delskill"
-0061671F push driftcity_dump.960F60                      L"/alchemylevel"
-006167C2 push driftcity_dump.9605AC                      L"/initfieldqslot"
-006167FB push driftcity_dump.960578                      L"/neowslotoff"
-0061681F push driftcity_dump.960550                      L"/neopvp"
-00617439 push driftcity_dump.9604F8                      L"/ghkrrh"
-0061744E push driftcity_dump.9604DC                      L"/shopshowall"
-00617463 push driftcity_dump.9604C8                      L"/observe"
-0061756B push driftcity_dump.9604B0                      L"/replay"
-006175EF push driftcity_dump.96048C                      L"/sreplay"
-006176A2 push driftcity_dump.960470                      L"/speed"
-00617725 push driftcity_dump.960460                      L"/accel"
-0061778C push driftcity_dump.960450                      L"/crash"
-006177F3 push driftcity_dump.960440                      L"/boost"
-0061785A push driftcity_dump.960430                      L"/camera"
-006178D5 push driftcity_dump.96041C                      L"/carpaint"
-00617906 push driftcity_dump.960408                      L"/suntint"
-00617955 push driftcity_dump.9603F4                      L"/cardecal"
-006179CC push driftcity_dump.9603E0                      L"/numplate"
+/bm - Always have boost available + no map collisions
+/xtrap - ?????
+/dev - ???
+/alpha - ???
+/hsbgen - ????
+/runsw - ???
+/UserID - ???
+/ticket - ???
+/DC_HongKong - ???
+/d - ???
+/fps - Shows FPS Stats
+/pvptraffic - ???
+/pvpfullstart - ???
+/pvpload - ???
+/renamechar - ???
+/level - ???
+/questclear - ???
+/jump X Z - Goes to coordinate
+/gps - Gets the current coordinates
+/angle - Gets the current angle (Quat)
+/move - ???
+/kick - ???
+/contestroom - Creates a room / Sends a request to the server
+/uc - ???
+/stat - ???
+/alchemylevel - ???
+/wmtimecheat - ??? 
+/renttime - ???
+/defaultteammark - ???
+/dumptexturelist - ???
+/savecubemap - ???
+/cruise - Cruises through the city like an NPC car
+/tmarktest - ???
+/couponitem - ??? 
+/stickerup - ???
+/stickerlist - ???
+/stickersearch - ????
+/callmission - Generates a call mission to accept
+/underauto - ????
+/underchase - ???
+/unloadcm - ???
+/addcombo - ???
+/couponvar - Prints out all couponvars
+/coupon - ???
+/membercheckoff - Prints out some kind of memerror text? (/memerror does the same)
+/recordall - ???
+/recordme - ???
+/stoprecord - ???
+/omdbase0 - Teleports you to the OMD Base 0
+/omdbase1 - Teleports you to the OMD Base 1
+/gr - Teleports you to driver dome 0 and opens your garage
+/as - Teleports you to driver dome and opens Car show room
+/ps - Teleports you to driver dome and opens part shop
+/ac - Teleports you to driver dome and opens auction house
+/bz - Teleports you to the battle zone in driver dome
+/tc - Teleports you to driver dome and opens team center / crew center
+/pgm - ???
+/fuel Amount - Sets your fuel to amount
+/mitron - Same as fuel
+/recordindex - Sends a chat message with something
+/resumerecord - Sends a chat message with something
+/dumpland - ???
+/fov - Sets your fov (small numbers)
+/saveindex - Sends a chat message with something
+/moon - Teleports you to moon palace
+/ko - Teleports you to koinonia
+/cras - Teleports you to Cras
+/oros - Teleports you to Oros
+/tai - Teleports you to Mitro City
+/pathcam - ???
+/aniscene - ???
+/superturbo - Always boost + super speed
+/turbo - Superturbo alias
+/enablerealmatch - prints out use /cgamematchtime
+/realmatchtime - prints out use /cgamematchtime
+/stat - ???
+/checkstat - ???
+/batman - Same as /bm
+/carscale - Changes the scale of your car
+/ping - Sends a latency packet
+/roomleave - ????
+/lapwin - Crashes the client!
+/getending - ???
+/testlog - Opens a gran console logfile?
+/repeatsticker - Opens a msgbox with sticker repeat count
+/script - ???
+/pvp - ???
+/pvpcreate - ???
+/pvpteam - ???
+/pvpjoin [roomId] - ???
+/clearnote - Prunes chat
+/vcb - ???
+/auctioniconcolor - Outputs something
+/effectrevive - ???
+/openinven - Opens the inventory
+/autopartypatrol - ???
+/pvptrack - Teleports to the PvPTrack
+/spenable - IsSwitchToPlayerEnable:1
+/pinfotest - ???
+/finishapprentice - ???
+/ditem - ???
+/rank - Force rank data sorting?
+/delskill - ???
+/initfieldqslot - FieldQuickSlot inited?
+/neowslotoff - Neo Weapon slot off
+/neopvp - ???
+/ghkrrh - ???
+/shopshowall - ???
+/observe - Opens something
+/replay - ???
+/sreplay - ???
+/speed - ???
+/accel - Opens auction house?
+/crash - Teleports to cras..
+/boost - ???
+/camera - ???
+/carpaint - ???
+/suntint - ???
+/cardecal - ???
+/numberplate - ???
+```
+
+```
+Address  Disassembly  
 006179FC push driftcity_dump.9603C8                      L"/setsticker"
 00617A1D push driftcity_dump.9603A8                      L"/removesticker"
 00617A3E push driftcity_dump.960394                      L"/carwheel"

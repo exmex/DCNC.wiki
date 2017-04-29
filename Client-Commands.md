@@ -1,1 +1,1 @@
-/bm - Always have boost available
+/bm - Always have boost available + no map collisions

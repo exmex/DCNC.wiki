@@ -1,1 +1,1 @@
-Copyright ©️ 2017 DCNC
+DCNC Copyright ©️ 2017 GigaToni

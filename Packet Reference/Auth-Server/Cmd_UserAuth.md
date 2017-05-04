@@ -1,0 +1,35 @@
+## Client->Server = Cmd_UserAuth (20)
+
+The first packet the auth server is receiving is the `Cmd_UserAuth` packet.
+This packet contains information about the user that is trying to log-in.
+
+* The first 4-Bytes is an int containing the protocol version the client is talking in
+* It follows by 80 bytes/chars of data for the username (UNICODE! So 40-Bytes * 2)
+* Then the password follows (ASCII! Null-terminated!)
+* At the end are 62-Bytes that are currently unknown
+
+### Raw packet data sent by client
+
+```h
+000000: 09 28 00 00 61 00 64 00 6D 00 69 00 6E 00 00 00  · ( · · a · d · m · i · n · · · 
+000016: 00 00 80 3F 00 00 00 00 00 00 00 00 00 00 80 3F  · · · ? · · · · · · · · · · · ? 
+000032: 00 00 00 00 00 00 00 00 00 00 80 3F 00 00 00 00  · · · · · · · · · · · ? · · · · 
+000048: 00 00 00 00 00 00 80 3F 00 00 00 00 00 00 00 00  · · · · · · · ? · · · · · · · · 
+000064: 00 00 80 3F 00 00 00 00 00 00 00 00 00 00 80 3F  · · · ? · · · · · · · · · · · ? 
+000080: 00 00 00 00 61 64 6D 69 6E 00 00 00 00 00 00 00  · · · · a d m i n · · · · · · · 
+000096: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  · · · · · · · · · · · · · · · · 
+000112: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  · · · · · · · · · · · · · · · · 
+000128: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  · · · · · · · · · · · · · · · · 
+000144: 00 00 00 00 47 7E 10 00  · · · · G · · · 
+```
+
+### Pseudo struct
+```c
+typedef struct 
+{
+	DWORD protocolVersion;
+	CHAR username[80];
+	string password;
+    BYTE unknown1[62];
+} UserAuth;
+```

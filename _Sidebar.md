@@ -11,11 +11,11 @@
 
 ## Auth Server
 * [Home](Auth-Server-Home)
-* [Cmd_UserAuth](Cmd_UserAuth)
-* [Cmd_ServerList](Cmd_ServerList)
-* [Cmd_UserAuthAck](Cmd_UserAuthAck)
-* [Cmd_ServerMessage](Cmd_ServerMessage)
-* [Cmd_ServerMessageAck](Cmd_ServerMessageAck)
+* [Cmd_UserAuth (20)](Cmd_UserAuth)
+* [Cmd_ServerList (23)](Cmd_ServerList)
+* [Cmd_UserAuthAck (22)](Cmd_UserAuthAck)
+* [Cmd_ServerMessage (24)](Cmd_ServerMessage)
+* [Cmd_ServerMessageAck (25)](Cmd_ServerMessageAck)
  
 ## Lobby Server
 * [Home](Lobby-Server-Home)

@@ -38,6 +38,8 @@ Server:
   * The udp port of the areaserver2
   * The port of the ranking server
 
+This is the answer packet to [Cmd_UserAuth (22)](Cmd_UserAuth)
+
 ```h
 000000: 16 00 23 95 D5 9C 00 00 00 00 16 26 50 02 00 00  · · # · · · · · · · · & P · · · 
 000016: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00  · · · · · · · · · · · · · · · · 

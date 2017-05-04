@@ -8,6 +8,8 @@ This packet contains information about the user that is trying to log-in.
 * Then the password follows (ASCII! Null-terminated!)
 * At the end are 62-Bytes that are currently unknown
 
+Answer Packet: [Cmd_UserAuthAck (21)](Cmd_UserAuthAck)
+
 ### Raw packet data sent by client
 
 ```h

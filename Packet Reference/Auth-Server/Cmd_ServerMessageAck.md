@@ -4,6 +4,8 @@ This packet is a response to Cmd_ServerMessage.
 
 **Since NeoCity only every has one server available, is this packet redundant and should not be sent.**
 
+This is the answer packet to [Cmd_ServerMessage (24)](Cmd_ServerMessage)
+
 ### Raw packet data sent by server
 
 ```

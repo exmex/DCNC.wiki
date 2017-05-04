@@ -6,6 +6,8 @@ In response to this packet, the server sents out packet Cmd_ServerList (23) and 
 
 **Since NeoCity only every has one server available, is this packet to be ignored.**
 
+Answer Packet: [Cmd_ServerMessageAck (25)](Cmd_ServerMessageAck)
+
 ### Raw packet data sent by client
 
 ```

@@ -14,6 +14,20 @@
 * [Cmd_UserAuthAck](Cmd_UserAuthAck)
 * [Cmd_ServerMessage](Cmd_ServerMessage)
 * [Cmd_ServerMessageAck](Cmd_ServerMessageAck)
+ 
+# Lobby Server Packet Reference
+* [Home](Lobby-Server-Home)
+* [Cmd_CheckInLobby (41)](Cmd_CheckInLobby)
+* [Cmd_CheckInLobbyAck (42)](Cmd_CheckInLobbyAck)
+* [Cmd_LobbyTimeAck (47)](Cmd_LobbyTimeAck)
+* [Cmd_UserInfo (60)](Cmd_UserInfo )
+* [Cmd_GameSetting (30)](Cmd_GameSetting)
+* [Cmd_UserInfoAck (61)](Cmd_UserInfoAck)
+* [Cmd_CheckCharName (80)](Cmd_CheckCharName)
+* [Cmd_CheckCharNameAck (81)](Cmd_CheckCharNameAck)
+* [Cmd_CreateChar (82)](Cmd_CreateChar)
+* [Cmd_CreateCharAck (83)](Cmd_CreateCharAck)
+* [Cmd_DeleteChar (84)](Cmd_DeleteChar)
 
 # Old
 * [TDF File Format](TDF-File-Format)

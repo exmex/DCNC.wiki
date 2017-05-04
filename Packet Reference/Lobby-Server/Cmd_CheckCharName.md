@@ -25,3 +25,17 @@ typedef struct
 
 };
 ```
+
+### Pseudo C# Class
+
+```csharp
+public class CheckCharacterNamePacket
+{
+    public string CharacterName;
+
+    public CheckCharacterNamePacket(Packet packet)
+    {
+        CharacterName = packet.Reader.ReadUnicode();
+    }
+}
+```

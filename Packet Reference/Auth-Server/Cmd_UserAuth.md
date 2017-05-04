@@ -8,7 +8,9 @@ This packet contains information about the user that is trying to log-in.
 * Then the password follows (ASCII! Null-terminated!)
 * At the end are 62-Bytes that are currently unknown
 
-Answer Packet: [Cmd_UserAuthAck (21)](Cmd_UserAuthAck)
+Answer Packets (In order):
+* [Cmd_ServerList (23)](Cmd_ServerList)
+* [Cmd_UserAuthAck (21)](Cmd_UserAuthAck)
 
 ### Raw packet data sent by client
 
@@ -29,9 +31,30 @@ Answer Packet: [Cmd_UserAuthAck (21)](Cmd_UserAuthAck)
 ```c
 typedef struct 
 {
-	DWORD protocolVersion;
-	CHAR username[80];
+	unsigned int protocolVersion;
+	char username[80];
 	string password;
-    BYTE unknown1[62];
+    char unknown1[62];
 } UserAuth;
+```
+
+### Pseudo C# Class
+
+```csharp
+public class UserAuthPacket
+{
+	public readonly int ProtocolVersion;
+	public readonly string Username;
+	public readonly string Password;
+
+	public UserAuthPacket(Packet packet)
+	{
+		ProtocolVersion = packet.Reader.ReadInt32();
+
+		Username = packet.Reader.ReadUnicodeStatic(40);
+
+		Password = packet.Reader.ReadAscii();
+		Password = Password.Substring(0, Password.Length - 1);
+	}
+}
 ```

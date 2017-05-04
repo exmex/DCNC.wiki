@@ -4,6 +4,11 @@ I'm unsure if this packet is needed. Since it gets already sent by the UserAuthA
 
 This packet contains only informations about the servers available. The pseudo struct should be self-explaining.
 
+This packet gets sent in the following packets:
+* Cmd_UserAuth
+* Cmd_ServerMessage
+* Cmd_UserAuth2
+
 ## Raw packet data sent by server
 
 ```h
@@ -17,6 +22,8 @@ This packet contains only informations about the servers available. The pseudo s
 000112: 00 01 7F 00 00 01 7F 00 00 01 7F 00 00 01 0D 2B  · · · · · · · · · · · · · · · + 
 000128: 03 2B 17 2B 21 2B CD 29 CE 29 46 2B  · + · + ! + · ) · ) F + 
 ```
+
+### Pseudo struct
 
 ```c
 typedef struct
@@ -49,4 +56,40 @@ typedef struct
     } Server;
     Server serverList[ServerCount];
 };
+```
+
+### Pseudo C# Class
+
+```csharp
+public class ServerListPacket
+{
+    public int ServerCount;
+
+    public struct Server
+    {
+        public string ServerName;
+        public uint ServerId;
+        public float PlayerCount;
+        public float MaxPlayers;
+        public int ServerState;
+        public int GameTime;
+        public int LobbyTime;
+        public int Area1Time;
+        public int Area2Time;
+        public int RankingUpdateTime;
+        public byte[] GameServerIp;
+        public byte[] LobbyServerIp;
+        public byte[] AreaServer1Ip;
+        public byte[] AreaServer2Ip;
+        public byte[] RankingServerIp;
+        public ushort GameServerPort;
+        public ushort LobbyServerPort;
+        public ushort AreaServerPort;
+        public ushort AreaServer2Port;
+        public ushort AreaServerUdpPort;
+        public ushort AreaServer2UdpPort;
+        public ushort RankingServerPort;
+    };
+    public Server[] Servers;
+}
 ```

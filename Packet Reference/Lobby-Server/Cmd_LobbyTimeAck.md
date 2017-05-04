@@ -17,3 +17,27 @@ typedef struct
     int TimeT;
 };
 ```
+
+### Pseudo C# Class
+
+```csharp
+public class LobbyTimeAckPacket
+{
+    public int LocalTime;
+    public int TimeT;
+
+    public LobbyTimeAckPacket()
+    {
+        LocalTime = Environment.TickCount;
+        TimeT = Environment.TickCount;
+    }
+    
+    public void Send(ushort packetId, Client client)
+    {
+        Packet packet = new Packet(packetId);
+        packet.Writer.Write(LocalTime);
+        packet.Writer.Write(TimeT);
+        client.Send(packet);
+    }
+}
+```

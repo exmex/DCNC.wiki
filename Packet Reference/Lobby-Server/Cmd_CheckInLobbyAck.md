@@ -27,3 +27,21 @@ typedef struct
     int Permission;
 };
 ```
+
+### Pseudo C# Class
+
+```csharp
+public class CheckInLobbyAckPacket
+{
+    public int Result = 1;
+    public int Permission = 0;
+    
+    public void Send(ushort packetId, Client client)
+    {
+        var ack = new Packet(packetId);
+        ack.Writer.Write(Result);
+        ack.Writer.Write(Permission);
+        client.Send(ack);
+    }
+}
+```

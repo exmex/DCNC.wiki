@@ -22,3 +22,13 @@ typedef struct
     char message[messageLength];
 };
 ```
+
+### Pseudo C# Class
+
+```csharp
+public class ServerMessagePacket
+{
+    int ServerId;
+    string message; // Or int message = 0;
+}
+```

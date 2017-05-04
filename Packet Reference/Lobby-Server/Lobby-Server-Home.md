@@ -18,10 +18,8 @@ This is a list of packets that are not sent in an order.
 * [Cmd_DeleteChar (84)](Cmd_DeleteChar)
 
 ### Already listed ones:
-* [Cmd_CheckInLobbyAck (42)](Cmd_CheckInLobbyAck)
-* [Cmd_LobbyTimeAck (47)](Cmd_LobbyTimeAck)
-* [Cmd_GameSetting (30)](Cmd_GameSetting)
-* [Cmd_UserInfoAck (61)](Cmd_UserInfoAck)
+* [Cmd_CheckInLobby (41)](Cmd_CheckInLobby)
+* [Cmd_UserInfo (60)](Cmd_UserInfo)
 
 ## Server -> Client
 * [Cmd_CheckCharNameAck (81)](Cmd_CheckCharNameAck)
@@ -29,5 +27,7 @@ This is a list of packets that are not sent in an order.
 * [Cmd_DeleteChar (84)](Cmd_DeleteChar)
 
 ### Already listed ones:
-* [Cmd_CheckInLobby (41)](Cmd_CheckInLobby)
-* [Cmd_UserInfo (60)](Cmd_UserInfo)
+* [Cmd_CheckInLobbyAck (42)](Cmd_CheckInLobbyAck)
+* [Cmd_LobbyTimeAck (47)](Cmd_LobbyTimeAck)
+* [Cmd_GameSetting (30)](Cmd_GameSetting)
+* [Cmd_UserInfoAck (61)](Cmd_UserInfoAck)

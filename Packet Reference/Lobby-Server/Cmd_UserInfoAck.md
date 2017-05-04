@@ -61,3 +61,54 @@ typedef struct
     Character characters[CharacterCount];
 };
 ```
+
+### Pseudo C# Class
+
+```csharp
+public class UserInfoAckPacket
+{
+    public int Permissions;
+    public int CharacterCount;
+    public string Username;
+    public Character[] Characters;
+    
+    public UserInfoAckPacket()
+    {
+        Permissions = 0;
+        CharacterCount = 0;
+        Username = "";
+        Characters = new Character[0];
+    }
+    
+    public void Send(ushort packetId, Client client)
+    {
+        Packet packet = new Packet(packetId);
+
+        packet.Writer.Write(Permissions);
+        packet.Writer.Write(CharacterCount);
+        packet.Writer.WriteUnicodeStatic(Username, 18);
+        packet.Writer.Write((long)0);
+        packet.Writer.Write((long)0);
+        packet.Writer.Write((long)0);
+        packet.Writer.Write(0);
+
+        foreach (Character character in Characters)
+        {
+            packet.Writer.WriteUnicodeStatic(character.Name, 21);
+            packet.Writer.Write(character.Cid);
+            packet.Writer.Write((int)character.Avatar);
+            packet.Writer.Write((int)character.Level);
+            packet.Writer.Write(character.CurrentCarId);
+            packet.Writer.Write(character.ActiveCar.CarType);
+            packet.Writer.Write(character.ActiveCar.BaseColor);
+            packet.Writer.Write(character.CreationDate);
+            packet.Writer.Write(character.Tid);
+            packet.Writer.Write(character.TeamMarkId);
+            packet.Writer.WriteUnicodeStatic(character.TeamName, 13);
+            packet.Writer.Write(0);
+        }
+
+        client.Send(packet);
+    }
+}
+```

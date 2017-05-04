@@ -27,3 +27,37 @@ typedef struct
     byte unknown1[4]; // 52 00 00 00 03 00 00 00
 };
 ```
+
+### Pseudo C# Class
+
+### Receiving
+
+```csharp
+public class DeleteCharacterPacket
+{
+    public string CharacterName;
+    public ulong CharacterId;
+    
+    public DeleteCharacterPacket(Packet packet)
+    {
+        CharacterName = packet.Reader.ReadUnicodeStatic(21);
+
+        CharacterId = packet.Reader.ReadUInt64();
+    }
+}
+```
+
+### Sending
+```csharp
+public class DeleteCharacterAckPacket
+{
+    public string CharacterName;
+
+    public void Send(Client client)
+    {
+        var ack = new Packet(Packets.DeleteCharAck);
+        ack.Writer.WriteUnicodeStatic(CharacterName, 21);
+        client.Send(ack);
+    }
+}
+```

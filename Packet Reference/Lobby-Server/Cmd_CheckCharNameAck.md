@@ -24,3 +24,21 @@ typedef struct
     byte Availability;
 };
 ```
+
+### Pseudo C# Class
+
+```csharp
+public class CheckCharacterNameAckPacket
+{
+    public string CharacterName;
+    public bool Availability;
+    
+    public void Send(Client client)
+    {
+        var ack = new Packet(Packets.CheckCharNameAck);
+        ack.Writer.WriteUnicodeStatic(CharacterName, 21);
+        ack.Writer.Write(Availability);
+        client.Send(ack);
+    }
+}
+```

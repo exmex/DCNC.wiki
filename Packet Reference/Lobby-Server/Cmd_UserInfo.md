@@ -26,3 +26,19 @@ typedef struct
     unsigned int Ticket;
 };
 ```
+
+### Pseudo C# Class
+
+```csharp
+public class UserInfoPacket
+{
+    public string Username;
+    public uint Ticket;
+
+    public UserInfoPacket(Packet packet)
+    {
+        Username = packet.Reader.ReadUnicodeStatic(32);
+        Ticket = packet.Reader.ReadUInt32();
+    }
+}
+```

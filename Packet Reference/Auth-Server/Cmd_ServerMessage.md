@@ -22,3 +22,12 @@ typedef struct
     int serverId;
 };
 ```
+
+### Pseudo C# Class
+
+```csharp
+public class ServerMessagePacket
+{
+    int ServerId;
+}
+```

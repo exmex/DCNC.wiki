@@ -20,3 +20,19 @@ typedef struct
     wstring_t CharacterName;
 };
 ```
+
+### Pseudo C# Class
+
+```csharp
+public class CreateCharAckPacket
+{
+    public string CharacterName;
+    
+    public void Send(ushort packetId, Client client)
+    {
+        var ack = new Packet(packetId);
+        ack.Writer.WriteUnicodeStatic(CharacterName, 21);
+        client.Send(ack);
+    }
+}
+```

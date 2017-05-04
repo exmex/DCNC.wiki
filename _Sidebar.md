@@ -7,7 +7,9 @@
 * [Commandline switches](Client-Command-Line-Switches)
 * [Chat commands](Client-Commands)
 
-# Auth Server Packet Reference
+# Packet References
+
+## Auth Server
 * [Home](Auth-Server-Home)
 * [Cmd_UserAuth](Cmd_UserAuth)
 * [Cmd_ServerList](Cmd_ServerList)
@@ -15,7 +17,7 @@
 * [Cmd_ServerMessage](Cmd_ServerMessage)
 * [Cmd_ServerMessageAck](Cmd_ServerMessageAck)
  
-# Lobby Server Packet Reference
+## Lobby Server
 * [Home](Lobby-Server-Home)
 * [Cmd_CheckInLobby (41)](Cmd_CheckInLobby)
 * [Cmd_CheckInLobbyAck (42)](Cmd_CheckInLobbyAck)
@@ -28,6 +30,12 @@
 * [Cmd_CreateChar (82)](Cmd_CreateChar)
 * [Cmd_CreateCharAck (83)](Cmd_CreateCharAck)
 * [Cmd_DeleteChar (84)](Cmd_DeleteChar)
+
+## Game Server
+* [Home](Game-Server-Home)
+ 
+## Ranking Server
+* [Home](Ranking-Server-Home)
 
 # Old
 * [TDF File Format](TDF-File-Format)

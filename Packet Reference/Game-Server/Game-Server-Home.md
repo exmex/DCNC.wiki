@@ -12,23 +12,24 @@ All pseudo structs are in order of the occurence in the packet.
 7. [Cmd_ItemList (400)](Cmd_ItemList)
 8. [Cmd_ItemListAck (401)](Cmd_ItemListAck)
 9. [Cmd_VisualItemList (1200)](Cmd_VisualItemList)
-10. -- Missing Answers
+10. [Cmd_VisualItemListAck (1201)](Cmd_VisualItemListAck) <- Special case please see content.
 11. [Cmd_MyStickerList (1350)](Cmd_MyStickerList)
-12. -- Missing Answers
+12. [Cmd_MyStickerListAck (1351)](Cmd_MyStickerListAck) <- Sepcial case please see content.
 13. [Cmd_MyAuctionList (580)](Cmd_MyAuctionList)
-14. -- Missing Answers
+14. [Cmd_MyAuctionListAck (581)](Cmd_MyAuctionListAck) <- Special case please see content.
 15. [Cmd_MyAuctionVSList (1600)](Cmd_MyAuctionVSList)
 16. -- Missing Answers
 17. [Cmd_MyAuctionCarList (1700)](Cmd_MyAuctionCarList)
-18. -- Missing Answers
+18. [Cmd_MyAuctionCarListAck (1701)](Cmd_MyAuctionCarListAck) <- Special case please see content.
 19. [Cmd_GetCouponForVar (1011)](Cmd_GetCouponForVar)
-20. -- Missing Answers
-21. [Cmd_GetCouponStampList (1013)](Cmd_GetCouponStampList)
-22. -- Missing Answers
-23. [Cmd_JoinChannel (125)](Cmd_JoinChannel)
-24. [Cmd_JoinChannelAck (126)](Cmd_JoinChannelAck)
-25. [Cmd_Weather (640)](Cmd_Weather)
-26. -- Missing rest.
+20. [Cmd_GetCouponForVarAck (1012)](Cmd_GetCouponForVarAck)
+21. [Cmd_UpdateCouponParam (1021)](Cmd_UpdateCouponParam)
+22. [Cmd_GetCouponStampList (1013)](Cmd_GetCouponStampList)
+23. [Cmd_GetCouponStampListAck (1014)](Cmd_GetCouponStampListAck)
+24. [Cmd_JoinChannel (125)](Cmd_JoinChannel)
+25. [Cmd_JoinChannelAck (126)](Cmd_JoinChannelAck)
+26. [Cmd_Weather (640)](Cmd_Weather)
+27. -- Missing rest.
 
 
 # Unordered Ranking server packets

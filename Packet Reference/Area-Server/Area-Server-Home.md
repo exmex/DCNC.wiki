@@ -20,6 +20,6 @@ This is a list of packets that are not sent in an order.
 * [Cmd_AreaChatAck (572)](Cmd_AreaChatAck)
 * [Cmd_AreaStatusAck (683)](Cmd_AreaStatusAck)
 * [Cmd_EnterAreaAck (563)](Cmd_EnterAreaAck)
-* [Cmd_UdpTimeSyncAck (541)](Cmd_UdpTimeSyncAck)
+* [Cmd_UdpTimeSyncAck (540)](Cmd_UdpTimeSyncAck)
 
 ### Already listed ones:

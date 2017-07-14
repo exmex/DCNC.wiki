@@ -1,6 +1,6 @@
 ## Server -> Client = Cmd_UdpTimeSyncAck (540)
 
-This is the answer packet to [Cmd_UdpTimeSync (539)](Cmd_UdpTimeSync)
+This is the answer packet to [Cmd_UdpTimeSync (540)](Cmd_UdpTimeSync)
 
 ### Raw packet data sent by server
 

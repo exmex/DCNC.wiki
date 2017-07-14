@@ -18,7 +18,7 @@
 * [Cmd_ServerMessageAck (25)](Cmd_ServerMessageAck)
 
 ## Area Server
-
+* [Home](Area-Server-Home)
 * [Cmd_AreaChat (571)](Cmd_AreaChat)
 * [Cmd_AreaChatAck (572)](Cmd_AreaChatAck)
 * [Cmd_AreaStatus (682)](Cmd_AreaStatus)
@@ -26,7 +26,7 @@
 * [Cmd_EnterArea (562)](Cmd_EnterArea)
 * [Cmd_EnterAreaAck (563)](Cmd_EnterAreaAck)
 * [Cmd_UdpTimeSync (540)](Cmd_UdpTimeSync) 
-* [Cmd_UdpTimeSyncAck (541)](Cmd_UdpTimeSyncAck)
+* [Cmd_UdpTimeSyncAck (540)](Cmd_UdpTimeSyncAck)
  
 ## Lobby Server
 * [Home](Lobby-Server-Home)

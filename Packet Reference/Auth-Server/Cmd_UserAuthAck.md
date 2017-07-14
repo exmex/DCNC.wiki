@@ -24,7 +24,7 @@ Server:
   * The current time of the lobbyserver
   * The current time of the area1server
   * The current time of the area2server
-  * ?????
+  * RankingUpdateTime?????
   * The Ip of the gameserver
   * The Ip of the lobbyserver
   * The Ip of the areaserver1
@@ -57,7 +57,7 @@ This is the answer packet to [Cmd_UserAuth (22)](Cmd_UserAuth)
 000208: 17 2B 21 2B CD 29 CE 29 46 2B  · + ! + · ) · ) F + 
 ```
 
-### Disassembled Infos
+### Disassembled (Pre-Alpha)
 
 ```c
 /* 2681 */
@@ -74,6 +74,8 @@ if ( !BS_AuthDB::UserAuth(v7, v6, &Serial, &nRet, v5) )
 
 msg.Content->m_Ticket = Ticket;
 msg.Content->m_Ret = nRet;
+
+ServerTable::SendServerList(&g_ServerTable, pAuthDispatch);
 ```
 
 ### Pseudo struct

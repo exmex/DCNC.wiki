@@ -3,7 +3,7 @@
 The first packet the auth server is receiving is the `Cmd_UserAuth` packet.
 This packet contains information about the user that is trying to log-in.
 
-* The first 4-Bytes is an int containing the protocol version the client is talking in
+* The first 4-Bytes are an int containing the protocol version the client is talking in
 * It follows by 80 bytes/chars of data for the username (UNICODE! So 40-Bytes * 2)
 * Then the password follows (ASCII! Null-terminated!)
 * At the end are 62-Bytes that are currently unknown
@@ -27,7 +27,7 @@ Answer Packets (In order):
 000144: 00 00 00 00 47 7E 10 00  · · · · G · · · 
 ```
 
-### Disassembled
+### Disassembled (Pre-Alpha)
 
 ```c
 /* 2364 */

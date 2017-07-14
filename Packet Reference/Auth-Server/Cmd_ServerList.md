@@ -2,6 +2,8 @@
 
 I'm unsure if this packet is needed. Since it gets already sent by the UserAuthAck packet. But in the leaked ZoneServer it gets sent *before* the UserAuthAck packet and *after* UserAuth.
 
+**Information shows that this packet is not needed. UserAuthAck already contains all informations!**
+
 This packet contains only informations about the servers available. The pseudo struct should be self-explaining.
 
 This packet gets sent in the following packets:
@@ -23,7 +25,7 @@ This packet gets sent in the following packets:
 000128: 03 2B 17 2B 21 2B CD 29 CE 29 46 2B  · + · + ! + · ) · ) F + 
 ```
 
-### Disassembled
+### Disassembled (Pre-Alpha)
 ```c
 /* 2792 */
 struct XiServerInfo

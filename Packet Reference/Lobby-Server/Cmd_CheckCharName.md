@@ -22,7 +22,6 @@ Answer packet: [Cmd_CheckCharNameAck (81)](Cmd_CheckCharNameAck)
 typedef struct
 {
     wstring_t CharacterName;
-
 };
 ```
 

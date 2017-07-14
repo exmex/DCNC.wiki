@@ -16,6 +16,10 @@
 * [Cmd_UserAuthAck (22)](Cmd_UserAuthAck)
 * [Cmd_ServerMessage (24)](Cmd_ServerMessage)
 * [Cmd_ServerMessageAck (25)](Cmd_ServerMessageAck)
+
+## Area Server
+* [Cmd_AreaChat (571)](Cmd_AreaChat)
+* [Cmd_AreaChatAck (572)](Cmd_AreaChatAck)
  
 ## Lobby Server
 * [Home](Lobby-Server-Home)

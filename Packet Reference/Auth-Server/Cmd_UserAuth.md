@@ -27,6 +27,20 @@ Answer Packets (In order):
 000144: 00 00 00 00 47 7E 10 00  · · · · G · · · 
 ```
 
+### Disassembled
+
+```c
+/* 2364 */
+struct __cppobj __unaligned __declspec(align(2)) BS_PktUserAuth : BS_PktBody
+{
+  unsigned int m_Version;
+  wchar_t m_ID[40];
+  char m_PW[64];
+};
+
+*(_DWORD *)(lpBuffer + 2) >= (unsigned int)BS_Global::AuthProtocolVersion
+```
+
 ### Pseudo struct
 ```c
 typedef struct 

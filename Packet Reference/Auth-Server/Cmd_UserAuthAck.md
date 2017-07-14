@@ -57,6 +57,25 @@ This is the answer packet to [Cmd_UserAuth (22)](Cmd_UserAuth)
 000208: 17 2B 21 2B CD 29 CE 29 46 2B  · + ! + · ) · ) F + 
 ```
 
+### Disassembled Infos
+
+```c
+/* 2681 */
+struct __cppobj __unaligned __declspec(align(2)) BS_PktUserAuthAck : BS_PktBody
+{
+  unsigned int m_Ticket;
+  unsigned int m_Ret;
+  unsigned int m_Time;
+  char m_STicket[64];
+};
+
+Ticket = (unsigned int)BS_TicketMgr::CreateTicket(v10, v9, 0, v8);
+if ( !BS_AuthDB::UserAuth(v7, v6, &Serial, &nRet, v5) )
+
+msg.Content->m_Ticket = Ticket;
+msg.Content->m_Ret = nRet;
+```
+
 ### Pseudo struct
 
 ```c

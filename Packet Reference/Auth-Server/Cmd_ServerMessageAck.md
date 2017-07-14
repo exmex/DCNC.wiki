@@ -12,6 +12,24 @@ This is the answer packet to [Cmd_ServerMessage (24)](Cmd_ServerMessage)
 000000: 19 00 00 00 00 00 00 00 00 00  · · · · · · · · · · 
 ```
 
+### Disassembled
+
+```c
+/* 2596 */
+struct __cppobj BS_PktServerMessageAck : BS_PktBody
+{
+  __unaligned __declspec(align(1)) unsigned int m_ServerId;
+  __unaligned __declspec(align(1)) unsigned int m_Size;
+  wchar_t m_Message[1];
+};
+
+if ( msgtxt._Mysize <= 0x7FFFFFFF )
+    StringCopyWorkerW(msg.Content->m_Message, msgtxt._Mysize, pszSrc);
+
+msg.Content->m_ServerId = lpMsg->m_ServerId;
+msg.Content->m_Size = msgtxt._Mysize + 1;
+```
+
 ### Pseudo struct
 
 ```c

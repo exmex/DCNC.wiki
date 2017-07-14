@@ -14,6 +14,18 @@ Answer Packet: [Cmd_ServerMessageAck (25)](Cmd_ServerMessageAck)
 000000: 00 00 00 00  · · · · 
 ```
 
+### Disassembled
+
+```c
+/* 2510 */
+struct __cppobj __unaligned __declspec(align(2)) BS_PktServerMessage : BS_PktBody
+{
+  unsigned int m_ServerId;
+};
+
+if ( *(_DWORD *)(lpBuffer + 2) )
+```
+
 ### Pseudo struct
 
 ```c

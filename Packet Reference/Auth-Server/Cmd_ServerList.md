@@ -23,6 +23,59 @@ This packet gets sent in the following packets:
 000128: 03 2B 17 2B 21 2B CD 29 CE 29 46 2B  · + · + ! + · ) · ) F + 
 ```
 
+### Disassembled
+```c
+/* 2792 */
+struct XiServerInfo
+{
+  wchar_t ServerName[32];
+  unsigned int ServerId;
+  float Current;
+  float Capacity;
+  int State;
+  int GameUpdateTime;
+  int LobbyUpdateTime;
+  int Area1UpdateTime;
+  int Area2UpdateTime;
+  unsigned int GameIp;
+  unsigned int LobbyIp;
+  unsigned int Area1Ip;
+  unsigned int Area2Ip;
+  unsigned __int16 GamePort;
+  unsigned __int16 LobbyPort;
+  unsigned __int16 Area1Port;
+  unsigned __int16 Area2Port;
+  unsigned __int16 Area1UDPPort;
+  unsigned __int16 Area2UDPPort;
+};
+
+struct __cppobj __unaligned __declspec(align(2)) BS_PktServerList : BS_PktBody
+{
+  unsigned int m_Size;
+  XiServerInfo m_Servers[1];
+};
+
+*(_DWORD *)(msg + 2) = nSize;
+for ( i = 0; ; ++i )
+{
+    v2 = thisa->m_servers._Myfirst ? thisa->m_servers._Mylast - thisa->m_servers._Myfirst : 0;
+    if ( i >= v2 )
+        break;
+    qmemcpy((void *)(msg + 124 * i + 6), &thisa->m_servers._Myfirst[i], 0x7Cu);
+    *(_DWORD *)(msg + 124 * i + 86) = GetSystemTick() - *(_DWORD *)(msg + 124 * i + 86);
+    *(_DWORD *)(msg + 124 * i + 90) = GetSystemTick() - *(_DWORD *)(msg + 124 * i + 90);
+    *(_DWORD *)(msg + 124 * i + 94) = GetSystemTick() - *(_DWORD *)(msg + 124 * i + 94);
+    *(_DWORD *)(msg + 124 * i + 98) = GetSystemTick() - *(_DWORD *)(msg + 124 * i + 98);
+    if ( thisa->m_servers._Myfirst[i].m_info.State == 100 )
+    {
+        *(_DWORD *)(msg + 124 * i + 86) = 0;
+        *(_DWORD *)(msg + 124 * i + 90) = 0;
+        *(_DWORD *)(msg + 124 * i + 94) = 0;
+        *(_DWORD *)(msg + 124 * i + 98) = 0;
+    }
+}
+```
+
 ### Pseudo struct
 
 ```c

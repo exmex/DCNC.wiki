@@ -10,6 +10,11 @@ Answer Packet: [Cmd_Ack ()](Cmd_Ack)
 
 ```
 
+### Decompiled
+
+```c
+```
+
 ### Pseudo struct
 
 ```c

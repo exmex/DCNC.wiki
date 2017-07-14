@@ -17,3 +17,7 @@ typedef struct
 {
 };
 ```
+
+### Pseudo C# Class
+```csharp
+```

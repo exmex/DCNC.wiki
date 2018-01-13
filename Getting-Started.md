@@ -1,14 +1,16 @@
 # Index
 
 1. [Requirements](#Requirements)
-1. [Download Repository](#Download-Repository)
-2. [Setting up MySQL](#Setting-up-MySQL)
-3. [Configuring DCNC](#Configuring-DCNC)
-4. [Starting DCNC](#Starting-DCNC)
-5. [Connecting to DCNC](#Connecting-to-DCNC)
+2. [Download Repository](#Download-Repository)
+3. [Building DCNC](#Building-DCNC)
+4. [Setting up MySQL](#Setting-up-MySQL)
+5. [Configuring DCNC](#Configuring-DCNC)
+6. [Starting DCNC](#Starting-DCNC)
+7. [Connecting to DCNC](#Connecting-to-DCNC)
 
 # Requirements
 
+* Visual Studio 2015 (C#)
 * MySQL >= 5.6
 * DCNC Hook & Injector or RiceLauncher
 
@@ -16,6 +18,12 @@
 
 1. Download the repository [here](https://github.com/exmex/DCNC/archive/master.zip)
 2. Extract the .zip file in C: (You could also extract it somewhere else, but then you've to modify the paths in this guide.)
+
+# Building DCNC
+
+1. Open src/NeoCity.sln with Visual Studio 2015
+2. Change from `Debug` to `Release`
+3. Click Build -> Build Solution (Or CTRL+SHIFT+B)
 
 # Setting up MySQL
 

@@ -1,12 +1,12 @@
 # Index
 
-1. [Requirements](#Requirements)
-2. [Download Repository](#Download-Repository)
-3. [Building DCNC](#Building-DCNC)
-4. [Setting up MySQL](#Setting-up-MySQL)
-5. [Configuring DCNC](#Configuring-DCNC)
-6. [Starting DCNC](#Starting-DCNC)
-7. [Connecting to DCNC](#Connecting-to-DCNC)
+1. [Requirements](#requirements)
+2. [Download Repository](#download-repository)
+3. [Building DCNC](#building-dcnc)
+4. [Setting up MySQL](#setting-up-mysql)
+5. [Configuring DCNC](#configuring-dcnc)
+6. [Starting DCNC](#starting-dcnc)
+7. [Connecting to DCNC](#connecting-to-dcnc)
 
 # Requirements
 

@@ -1,5 +1,6 @@
 # Navigation
 * [Home](home)
+* [Getting Started](Getting-Started)
 
 # Client Stuff
 * [Packet List](0.77a-Client-Packet-List)

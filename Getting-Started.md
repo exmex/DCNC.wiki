@@ -68,8 +68,8 @@ database : DCNC
 ```
 
 # Starting-DCNC
-1. Congratulations on making this far. Now you're ready to start the server. At the time of writing this guide there is no specified order in which you have to start the servers. It is however recommended to start the server **BEFORE** the client because in testing the client couldn't sometimes connect to the server when starting the client first.
+1. Congratulations on making it this far. Now you're ready to start the server. At the time of writing this guide there is no specified order in which you have to start the servers. It is however recommended to start the server **BEFORE** the client because in testing the client couldn't sometimes connect to the server when starting the client first.
 
 # Connecting-to-DCNC
 
-1. amPerl was so kind to release a injector with launcher called `RiceLauncher` this is the recommended method of running the client since DCNC Hook & Injector is still in early developmentphase. Please seek it out yourself.
+1. amPerl was so kind to release an injector with launcher called `RiceLauncher` this is the recommended method of running the client since DCNC Hook & Injector is still in early developmentphase. Please seek it out yourself.

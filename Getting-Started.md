@@ -10,9 +10,9 @@
 
 # Requirements
 
-* Visual Studio 2015 (C#)
-* MySQL >= 5.6
-* DCNC Hook & Injector or RiceLauncher
+* [Visual Studio 2015](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15) or higher (C#)
+* [MySQL](https://dev.mysql.com/downloads/mysql/) >= 5.6 (**DCNC was not tested against MariaDB**)
+* [DCNC Hook](https://github.com/exmex/DCNC-Tools/tree/master/Injector/Hook) & [Injector](https://github.com/exmex/DCNC-Tools/tree/master/Injector/Launcher) or RiceLauncher
 
 # Download Repository
 
@@ -67,9 +67,9 @@ pass     : 123456
 database : DCNC
 ```
 
-# Starting-DCNC
+# Starting DCNC
 1. Congratulations on making it this far. Now you're ready to start the server. At the time of writing this guide there is no specified order in which you have to start the servers. It is however recommended to start the server **BEFORE** the client because in testing the client couldn't sometimes connect to the server when starting the client first.
 
-# Connecting-to-DCNC
+# Connecting to DCNC
 
 1. amPerl was so kind to release an injector with launcher called `RiceLauncher` this is the recommended method of running the client since DCNC Hook & Injector is still in early developmentphase. Please seek it out yourself.
